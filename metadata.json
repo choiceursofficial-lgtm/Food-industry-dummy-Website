@@ -1,0 +1,6 @@
+{
+  "name": "Plastora Industries",
+  "description": "Immersive 3D industrial plastic pallet experience for the food supply chain — from fresh produce to global delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
